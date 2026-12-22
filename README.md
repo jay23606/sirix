@@ -147,8 +147,9 @@ by timestamp; each page read combines at most N fragments. The full strategy wal
 
 ## Quick Start
 
-> **Platform support:** Linux (x86-64 and arm64), macOS, and Windows are CI-tested on every pull request.
-> Linux x86-64 additionally gets native binaries and the Docker images; what is supported where is
+> **Platform support:** Linux x86-64 runs the whole test suite on every pull request; Linux arm64,
+> macOS, and Windows run the `sirix-core`, `sirix-query`, `sirix-kotlin-api` and `sirix-kotlin-cli`
+> tests. Linux x86-64 additionally gets native binaries and the Docker images; what is supported where is
 > specified in [OPS-101](spec/OPS-operations.md#ops-101--supported-platforms), and known limitations are
 > listed in [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md).
 
