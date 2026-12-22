@@ -20,8 +20,8 @@ There are three ways to run the server, fastest first:
 ./gradlew :sirix-rest-api:shadowJar
 # -> bundles/sirix-rest-api/build/libs/sirix-rest-api-<version>-fat.jar
 
-# ...or download it from a GitHub release:
-# https://github.com/sirixdb/sirix/releases
+# ...or download it from Maven Central (classifier `fat`):
+# https://repo1.maven.org/maven2/io/sirix/sirix-rest-api/
 ```
 
 The fat jar is compiled with `--enable-preview`, which pins it to the exact JDK

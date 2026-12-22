@@ -148,7 +148,8 @@ by timestamp; each page read combines at most N fragments. The full strategy wal
 ## Quick Start
 
 > **Platform support:** Linux (x86-64 and arm64), macOS, and Windows are CI-tested on every pull request.
-> Linux x86-64 additionally gets native binaries and the Docker images; known limitations are
+> Linux x86-64 additionally gets native binaries and the Docker images; what is supported where is
+> specified in [OPS-101](spec/OPS-operations.md#ops-101--supported-platforms), and known limitations are
 > listed in [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md).
 
 ### Using Docker and the REST API
@@ -196,7 +197,17 @@ SirixDB provides two CLI tools, both available as instant-startup native binarie
 | `sirix-cli` | sirix-kotlin-cli | Full-featured CLI for database operations |
 | `sirix-shell` | sirix-query | Interactive JSONiq/XQuery shell |
 
-Build native binaries with the [GraalVM toolchain documented here](docs/NATIVE_IMAGE.md#toolchain):
+Releases after 1.0.0-beta7 attach `sirix-cli`, and the REST server as `sirix-rest-api`, for
+Linux x86-64 to the [GitHub release](https://github.com/sirixdb/sirix/releases). They need no JDK:
+
+```bash
+sha256sum --check sirix-cli-<version>-linux-x64.tar.gz.sha256
+tar -xzf sirix-cli-<version>-linux-x64.tar.gz
+sirix-cli-<version>-linux-x64/sirix-cli -h
+```
+
+For other platforms, and for `sirix-shell`, build them with the
+[GraalVM toolchain documented here](docs/NATIVE_IMAGE.md#toolchain):
 
 ```bash
 # Build both CLIs as native binaries

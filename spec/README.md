@@ -17,6 +17,7 @@ or frozen release artifact is claimed by this documentation change.
 | [REST](REST-api.md) | OpenAPI baseline, revisions, preconditions, authorization, errors; the diff-annotated resource read: change entries, aggregated tree, counts and sizes, budget and scope, change sources, work budgets, concurrency; revision-pinned query result paging: result window, snapshot token, pinned revisions; typed path summaries: selection, segments, refusals, read work | P0 draft |
 | [MEM](MEM-memory-pool.md) | one evictable memory pool: frames return budget across size classes, one cache frame budget with proportional eviction, compact-image pool reservation | P0 draft (decisions of 2026-11-26 folded in); steps 1, 2 and 3 implemented (`partial`) |
 | [QRY](QRY-query-execution.md) | column-served predicated count/sum with nested array membership: claimed shapes, interpreter equality, scope and seam proofs, threads, revisions, work/allocation budgets; readers of stored descendant counts; one resolver for every revision a query does not name; what a failed query releases in a session that outlives it | P0 draft (maintainer decisions of 2026-11-28 folded in) |
+| [OPS](OPS-operations.md) | what a release publishes: supported platforms, native archives, profile-guided builds, the smoke test of every published artifact, the release block and its rehearsal | Draft; distribution scope only |
 | [NATIVE](NATIVE-embedded-c-api.md) | JVM-free C/C++/Rust/Python embedding, stable ABI 1, JSON/XML parity; no build-host path in a shipped native executable | Design adopted for 1.0; runtime implementation pending; NATIVE-508 implemented for `sirix-cli` (`partial`) |
 
 Requirement IDs are stable and never reused. Every numbered requirement has a test
@@ -30,7 +31,7 @@ harnesses annotated with `@Verifies`. Repository-wide annotation migration, spec
 response validation and compiled API checking remain planned.
 Full MODEL/IDX/DIFF/LIM/SEC chapters, query execution beyond the [QRY scope](QRY-query-execution.md#scope),
 and broader valid-time semantics remain P1;
-MCP/OPS and formal models remain later work. Required cross-cutting decisions already
+MCP, OPS beyond distribution, and formal models remain later work. Required cross-cutting decisions already
 have stable owners here: HOT rules FMT-301–304, defaults CONF-106, budgets CONV-301,
 JSON replacement JAPI-301–302, derived backup TXN-613, conditional writes TXN-311 with
 REST-204/205 and JAPI-111, descendant counts FMT-501, CONF-110 and TXN-901–908 with
