@@ -7,9 +7,9 @@ The `:sirix-query:nativeCompile` task builds a Graal native image for
 
 The native build is pinned to **Oracle GraalVM 25.6 GA** (`GRAALVM_VERSION` 25.6.5.1,
 `JAVA_VERSION` 25.0.5.1) in `.github/workflows/gradle.yml`,
-`.github/workflows/native-library-smoke.yml` and `.github/workflows/release.yml`. It therefore follows the GraalVM **innovation**
-line, not the 25.0.x LTS line: Native Image on the LTS line cannot build
-build-time-initialized, address-less FFM downcall handles
+`.github/workflows/native-library-smoke.yml` and `.github/workflows/release.yml`. It therefore
+follows the GraalVM **innovation** line, not the 25.0.x LTS line: Native Image on the LTS line
+cannot build build-time-initialized, address-less FFM downcall handles
 ([oracle/graal#14860](https://github.com/oracle/graal/issues/14860)), which costs the io_uring
 reader microseconds per Java-to-native call instead of nanoseconds. The innovation line has a
 shorter support window, so this pin has to move forward with each innovation release.
