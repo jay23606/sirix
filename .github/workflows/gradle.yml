@@ -42,6 +42,8 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
       - name: Compile and package
         run: ./gradlew classes testClasses :sirix-benchmarks:jmhClasses :sirix-rest-api:shadowJar spotlessCheck --parallel --refresh-dependencies
+      - name: Check the release publishing contract (OPS-104, OPS-105)
+        run: python3 -B .github/scripts/tests/release_build_contract.py
       - name: Cache build output
         uses: actions/cache/save@v4
         with:
