@@ -94,7 +94,7 @@ and is removed with it.
 
 **Where to go next:** [`docs/QUICKSTART.md`](docs/QUICKSTART.md) continues with queries, more
 updates, history and diffs. For grouped JSON revision comparisons and subtree navigation, see the
-[diff-annotated read guide](docs/DIFF_READ.md). The
+[diff-annotated read guide](docs/DIFF_READ.md) (newer than the image above: build from source). The
 [OpenAPI specification](bundles/sirix-rest-api/src/main/resources/openapi.yaml) defines the endpoint
 contract. The [agent quickstart](docs/AGENT_QUICKSTART.md) also covers reversible JVM, REST and
 JSONiq edits. To use SirixDB without Docker, see
