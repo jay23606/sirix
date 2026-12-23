@@ -288,7 +288,8 @@ requires that report alongside the engine reports. Sonar restores the PIT toolin
 import location, and requires it alongside the engine reports before analysis.
 
 The independent `Python mutation tooling` job discovers all `test_*.py` suites under
-`.github/scripts/tests/`, covering mutation tooling and changelog/lesson fragments, with branch
+`.github/scripts/tests/`, covering mutation tooling, changelog/lesson fragments and the release
+tooling of the [artifacts checklist](#release-artifacts-checklist) above, with branch
 coverage (85% minimum) and uploads `coverage-python`. Sonar requires this lane, downloads
 its XML to `build/reports/python/python-coverage.xml`, verifies the report exists, and imports it
 through `sonar.python.coverage.reportPaths`. The root Python test directory is explicitly
